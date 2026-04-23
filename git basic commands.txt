@@ -1,0 +1,27 @@
+hi all
+git basic commands
+1.git init(only for the first time):it will change working folder as local repo by creating .git file in it
+2.git remote add origin <new repo git link>(only for new repo):it will change local repo to remote repo(here origin is like alias for that git link)
+3.git config :only for new users
+	git config --global user.name
+	git config --global user.email
+
+4.git add .:add all files and folders to remote repo
+5.git status:to check status of local repo whether all folders r added or not
+6.git commit -m "msg":means u r conforming
+7.git push origin master :we r pushing our remote repo to main branch
+
+
+pulling:
+1.create folder
+2.open cmd from that folder
+3.for first time use git clone(will get entire repo):git clone git link of that repo
+4.from 2nd time onwards use git pull: pulling new files to local repo(origin) from master(main branch)
+	git pull origin master
+
+switching
+1.create new branch:git branch branch_name
+2.list of branches:git branch -a(list in that one have *-current branch)
+3.switching:git checkout branch_name	
+
+
